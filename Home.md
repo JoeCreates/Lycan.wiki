@@ -1,4 +1,4 @@
-Lycan is a game framework extending HaxeFlixel, currently under development. It aims to solve fundamental flaws in Flixel, extends features, and provide more concrete implementations of common game features.
+Lycan is a game framework extending HaxeFlixel, currently under development. It aims to make Flixel easier to use, extends features, and provide more concrete implementations of common game features.
 
 ## Goals
 * Allow for composition based design in a way which is compatible with Flixel

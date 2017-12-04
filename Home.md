@@ -7,6 +7,7 @@ Lycan is a game framework extending HaxeFlixel, currently under development. It 
 * Features for mobile games such as UI, achievements, ads and IAP
 * Provide tools for procedurally generating content such as art (especially for game jams and prototypes)
 * Reduce the need for boilerplate
+* Reimplement some flixel and flixel-addons features as components instead of FlxSprite subclasses
 
 ## Features
 ### General

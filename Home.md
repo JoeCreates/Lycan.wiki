@@ -17,6 +17,7 @@ Lycan is a game framework extending HaxeFlixel, currently under development. It 
 * Box2D physics integration (Which is better suited to certain types of game than Nape)
 * Cinematics scripting
 * Threaded loading
+* More robust system for attaching sprites to each other
 ### Tiled Map Editor
 * Load a tiled level instantly into a playable World object
 * Easily define how objects are loaded
@@ -48,6 +49,6 @@ Lycan is a game framework extending HaxeFlixel, currently under development. It 
 * Procgen stars and sparkles (TODO)
 * Cinematic text animations
 ### Utilities
-* More robust system for attaching sprites to each other
 * Position anything from its center
 * Conditional events
+* Parallax utilities

@@ -32,6 +32,7 @@ Lycan is a game framework extending HaxeFlixel, currently under development. It 
 * Collectables
 * Moving platforms
 * Power circuits
+* Isometric maps and components (TODO)
 ### Mobile Games
 * UI elements such as draggable menus and viewports
 * Achievements
@@ -48,6 +49,8 @@ Lycan is a game framework extending HaxeFlixel, currently under development. It 
 * Procgen circular graphics such as wheels, gears, dawn beams
 * Procgen stars and sparkles (TODO)
 * Cinematic text animations
+* Improved particle system (TODO)
+* Various particle effect presets (TODO)
 ### Utilities
 * Position anything from its center
 * Conditional events
